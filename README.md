@@ -36,7 +36,7 @@ The final Power BI dashboard was designed to provide both high-level KPIs and gr
 ## 4. Recommendations
 Based on the analysis and the newly established reporting framework, the following strategic actions are recommended for City Hospital:
 
-* **Implement Periodic Data Audits:** Continue using the "Column Quality" and "Data Profiling" features in Power BI to maintain high data standards and prevent "dirty data" from influencing executive decisions.
+* **Implement Periodic Data Audits:** Continue using the "Column Quality" and "Data Profiling" features in Power BI to maintain high data standards.
 * **Optimize Resource Allocation:** Use the departmental revenue and volume insights to reallocate staff and medical resources to high-demand periods, reducing wait times and overhead costs.
 * **Expand DAX Metrics:** Develop more complex measures, such as "Average Revenue per Patient" and "Year-over-Year Growth," to provide deeper context to the financial figures.
 * **Automate Reporting:** Schedule automatic data refreshes to ensure the leadership team is always viewing the most current information during weekly strategy meetings.
